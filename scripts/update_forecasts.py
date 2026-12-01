@@ -1,4 +1,4 @@
-import json, math, time, urllib.request, urllib.parse, pathlib, datetime
+import statistics, json, math, time, urllib.request, urllib.parse, pathlib, datetime
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 FIELDS=['snowfall_sum','rain_sum','temperature_2m_min','temperature_2m_max','wind_speed_10m_max']
 def now(): return datetime.datetime.now(datetime.timezone.utc).isoformat()
@@ -10,10 +10,20 @@ def normalize(v):
         a=d.get(k,[]); out[k]=[a[i] if i<len(a) and isinstance(a[i],(int,float)) and math.isfinite(a[i]) else None for i in range(len(dates))]
     if unit=='cm': out['snowfall_sum']=[x/2.54 if x is not None else None for x in out['snowfall_sum']]
     if not all(x is not None and x>=0 for x in out['snowfall_sum']): raise ValueError('Incomplete snowfall')
-    return {'daily':out,'fetched':now()}
+    h=v.get('hourly') or {}; units=v.get('hourly_units') or {}; times=h.get('time',[]); values=h.get('freezing_level_height',[])
+    factor={'m':3.28084,'ft':1}.get(units.get('freezing_level_height'))
+    pairs=[(t,x*factor) for t,x in zip(times,values) if factor and isinstance(t,str) and isinstance(x,(int,float)) and math.isfinite(x)]
+    for key in ['freeze_min','freeze_max','freeze_ski']:
+        out[key]=[]
+    for day in dates:
+        a=[x for t,x in pairs if t[:10]==day]; b=[x for t,x in pairs if t[:10]==day and '09:00'<=t[11:16]<='16:00']
+        out['freeze_min'].append(min(a) if len(a)>=23 else None)
+        out['freeze_max'].append(max(a) if len(a)>=23 else None)
+        out['freeze_ski'].append(statistics.median(b) if len(b)==8 else None)
+    return {'daily':out,'fetched':now(),'timezone':v.get('timezone'),'freezing':{'time':[t for t,x in pairs],'feet':[x for t,x in pairs]}}
 def fetch(rs):
     p={k:','.join(str(r[v]) for r in rs) for k,v in [('latitude','lat'),('longitude','lon'),('elevation','elev')]}
-    p.update(daily=','.join(FIELDS),temperature_unit='fahrenheit',wind_speed_unit='mph',precipitation_unit='inch',timezone='auto',forecast_days=10)
+    p.update(hourly='freezing_level_height',daily=','.join(FIELDS),temperature_unit='fahrenheit',wind_speed_unit='mph',precipitation_unit='inch',timezone='auto',forecast_days=10)
     for attempt in range(2):
         try:
             with urllib.request.urlopen('https://api.open-meteo.com/v1/forecast?'+urllib.parse.urlencode(p),timeout=60) as response: j=json.load(response)
