@@ -43,7 +43,9 @@ def main():
         for r,v in zip(batch,results):
             try: entries[r['name']]=normalize(v); count+=1
             except Exception as e: errors.append(f"{r['name']}: {e}")
-    print(f'Updated {count}/{len(rs)}; errors: {errors}')
+    freeze_complete=sum(all(isinstance(x,(int,float)) and math.isfinite(x) for x in e.get('daily',{}).get('freeze_ski',[])) and len(e.get('daily',{}).get('freeze_ski',[]))==10 for e in entries.values())
+    print(f'Updated {count}/{len(rs)}; errors: {errors}; complete freezing coverage (including cached): {freeze_complete}/{len(rs)}')
+    if count==0: raise SystemExit('No fresh forecasts; refusing to replace published site')
     if not entries: raise SystemExit('No forecasts available; no file published')
     tmp=path.with_suffix('.tmp'); tmp.write_text(json.dumps(dict(schema=1,updated=now(),resorts=entries,errors=errors),allow_nan=False)); tmp.replace(path)
 if __name__=='__main__': main()
