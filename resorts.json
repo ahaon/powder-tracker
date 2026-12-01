@@ -1,0 +1,452 @@
+[
+  {
+    "name": "Crystal Mountain",
+    "pass": "Ikon",
+    "region": "PNW",
+    "lat": 46.94,
+    "lon": -121.48,
+    "elev": 1700,
+    "site": "crystalmountainresort.com"
+  },
+  {
+    "name": "Stevens Pass",
+    "pass": "Epic",
+    "region": "PNW",
+    "lat": 47.74,
+    "lon": -121.09,
+    "elev": 1450,
+    "site": "stevenspass.com"
+  },
+  {
+    "name": "Alpental",
+    "pass": "Ikon",
+    "region": "PNW",
+    "lat": 47.44,
+    "lon": -121.43,
+    "elev": 1300,
+    "site": "summitatsnoqualmie.com"
+  },
+  {
+    "name": "Mt. Bachelor",
+    "pass": "Ikon",
+    "region": "PNW",
+    "lat": 43.98,
+    "lon": -121.69,
+    "elev": 2200,
+    "site": "mtbachelor.com"
+  },
+  {
+    "name": "Whistler Blackcomb",
+    "pass": "Epic",
+    "region": "Canada",
+    "lat": 50.08,
+    "lon": -122.95,
+    "elev": 1850,
+    "site": "whistlerblackcomb.com"
+  },
+  {
+    "name": "Revelstoke",
+    "pass": "Ikon",
+    "region": "Canada",
+    "lat": 51.0,
+    "lon": -118.15,
+    "elev": 1750,
+    "site": "revelstokemountainresort.com"
+  },
+  {
+    "name": "Sun Peaks",
+    "pass": "Ikon",
+    "region": "Canada",
+    "lat": 50.89,
+    "lon": -119.88,
+    "elev": 1700,
+    "site": "sunpeaksresort.com"
+  },
+  {
+    "name": "RED Mountain",
+    "pass": "Ikon",
+    "region": "Canada",
+    "lat": 49.1,
+    "lon": -117.85,
+    "elev": 1500,
+    "site": "redresort.com"
+  },
+  {
+    "name": "Fernie",
+    "pass": "Epic",
+    "region": "Canada",
+    "lat": 49.46,
+    "lon": -115.09,
+    "elev": 1500,
+    "site": "skifernie.com"
+  },
+  {
+    "name": "Kicking Horse",
+    "pass": "Epic",
+    "region": "Canada",
+    "lat": 51.3,
+    "lon": -117.05,
+    "elev": 1900,
+    "site": "kickinghorseresort.com"
+  },
+  {
+    "name": "Lake Louise",
+    "pass": "Ikon",
+    "region": "Canada",
+    "lat": 51.44,
+    "lon": -116.16,
+    "elev": 2100,
+    "site": "skilouise.com"
+  },
+  {
+    "name": "Sunshine Village",
+    "pass": "Ikon",
+    "region": "Canada",
+    "lat": 51.08,
+    "lon": -115.77,
+    "elev": 2300,
+    "site": "skibanff.com"
+  },
+  {
+    "name": "Palisades Tahoe",
+    "pass": "Ikon",
+    "region": "California",
+    "lat": 39.19,
+    "lon": -120.26,
+    "elev": 2350,
+    "site": "palisadestahoe.com"
+  },
+  {
+    "name": "Kirkwood",
+    "pass": "Epic",
+    "region": "California",
+    "lat": 38.68,
+    "lon": -120.07,
+    "elev": 2600,
+    "site": "kirkwood.com"
+  },
+  {
+    "name": "Heavenly",
+    "pass": "Epic",
+    "region": "California",
+    "lat": 38.94,
+    "lon": -119.94,
+    "elev": 2550,
+    "site": "skiheavenly.com"
+  },
+  {
+    "name": "Northstar",
+    "pass": "Epic",
+    "region": "California",
+    "lat": 39.27,
+    "lon": -120.13,
+    "elev": 2300,
+    "site": "northstarcalifornia.com"
+  },
+  {
+    "name": "Mammoth",
+    "pass": "Ikon",
+    "region": "California",
+    "lat": 37.63,
+    "lon": -119.03,
+    "elev": 2900,
+    "site": "mammothmountain.com"
+  },
+  {
+    "name": "June Mountain",
+    "pass": "Ikon",
+    "region": "California",
+    "lat": 37.77,
+    "lon": -119.09,
+    "elev": 2700,
+    "site": "junemountain.com"
+  },
+  {
+    "name": "Alta",
+    "pass": "Ikon",
+    "region": "Utah",
+    "lat": 40.58,
+    "lon": -111.63,
+    "elev": 2900,
+    "site": "alta.com"
+  },
+  {
+    "name": "Snowbird",
+    "pass": "Ikon",
+    "region": "Utah",
+    "lat": 40.57,
+    "lon": -111.65,
+    "elev": 2850,
+    "site": "snowbird.com"
+  },
+  {
+    "name": "Brighton",
+    "pass": "Ikon",
+    "region": "Utah",
+    "lat": 40.6,
+    "lon": -111.58,
+    "elev": 2900,
+    "site": "brightonresort.com"
+  },
+  {
+    "name": "Solitude",
+    "pass": "Ikon",
+    "region": "Utah",
+    "lat": 40.62,
+    "lon": -111.59,
+    "elev": 2800,
+    "site": "solitudemountain.com"
+  },
+  {
+    "name": "Snowbasin",
+    "pass": "Ikon",
+    "region": "Utah",
+    "lat": 41.21,
+    "lon": -111.86,
+    "elev": 2300,
+    "site": "snowbasin.com"
+  },
+  {
+    "name": "Deer Valley",
+    "pass": "Ikon",
+    "region": "Utah",
+    "lat": 40.62,
+    "lon": -111.48,
+    "elev": 2500,
+    "site": "deervalley.com"
+  },
+  {
+    "name": "Park City",
+    "pass": "Epic",
+    "region": "Utah",
+    "lat": 40.65,
+    "lon": -111.51,
+    "elev": 2600,
+    "site": "parkcitymountain.com"
+  },
+  {
+    "name": "Schweitzer",
+    "pass": "Ikon",
+    "region": "Northern Rockies",
+    "lat": 48.37,
+    "lon": -116.62,
+    "elev": 1650,
+    "site": "schweitzer.com"
+  },
+  {
+    "name": "Big Sky",
+    "pass": "Ikon",
+    "region": "Northern Rockies",
+    "lat": 45.28,
+    "lon": -111.4,
+    "elev": 2600,
+    "site": "bigskyresort.com"
+  },
+  {
+    "name": "Jackson Hole",
+    "pass": "Ikon",
+    "region": "Northern Rockies",
+    "lat": 43.59,
+    "lon": -110.86,
+    "elev": 2600,
+    "site": "jacksonhole.com"
+  },
+  {
+    "name": "Steamboat",
+    "pass": "Ikon",
+    "region": "Colorado",
+    "lat": 40.46,
+    "lon": -106.77,
+    "elev": 2700,
+    "site": "steamboat.com"
+  },
+  {
+    "name": "Winter Park",
+    "pass": "Ikon",
+    "region": "Colorado",
+    "lat": 39.88,
+    "lon": -105.76,
+    "elev": 3200,
+    "site": "winterparkresort.com"
+  },
+  {
+    "name": "Copper",
+    "pass": "Ikon",
+    "region": "Colorado",
+    "lat": 39.48,
+    "lon": -106.16,
+    "elev": 3300,
+    "site": "coppercolorado.com"
+  },
+  {
+    "name": "Arapahoe Basin",
+    "pass": "Ikon",
+    "region": "Colorado",
+    "lat": 39.64,
+    "lon": -105.87,
+    "elev": 3500,
+    "site": "arapahoebasin.com"
+  },
+  {
+    "name": "Vail",
+    "pass": "Epic",
+    "region": "Colorado",
+    "lat": 39.61,
+    "lon": -106.35,
+    "elev": 3100,
+    "site": "vail.com"
+  },
+  {
+    "name": "Beaver Creek",
+    "pass": "Epic",
+    "region": "Colorado",
+    "lat": 39.6,
+    "lon": -106.52,
+    "elev": 3000,
+    "site": "beavercreek.com"
+  },
+  {
+    "name": "Breckenridge",
+    "pass": "Epic",
+    "region": "Colorado",
+    "lat": 39.48,
+    "lon": -106.07,
+    "elev": 3300,
+    "site": "breckenridge.com"
+  },
+  {
+    "name": "Keystone",
+    "pass": "Epic",
+    "region": "Colorado",
+    "lat": 39.59,
+    "lon": -105.95,
+    "elev": 3200,
+    "site": "keystoneresort.com"
+  },
+  {
+    "name": "Crested Butte",
+    "pass": "Epic",
+    "region": "Colorado",
+    "lat": 38.9,
+    "lon": -106.96,
+    "elev": 3200,
+    "site": "skicb.com"
+  },
+  {
+    "name": "Aspen Snowmass",
+    "pass": "Ikon",
+    "region": "Colorado",
+    "lat": 39.19,
+    "lon": -106.95,
+    "elev": 3200,
+    "site": "aspensnowmass.com"
+  },
+  {
+    "name": "Telluride",
+    "pass": "Epic",
+    "region": "Colorado",
+    "lat": 37.93,
+    "lon": -107.85,
+    "elev": 3200,
+    "site": "tellurideskiresort.com"
+  },
+  {
+    "name": "Summit Central",
+    "region": "PNW",
+    "lat": 47.42,
+    "lon": -121.41,
+    "elev": 1150,
+    "site": "summitatsnoqualmie.com",
+    "pass": "Ikon"
+  },
+  {
+    "name": "Summit East",
+    "region": "PNW",
+    "lat": 47.4,
+    "lon": -121.4,
+    "elev": 1150,
+    "site": "summitatsnoqualmie.com",
+    "pass": "Ikon"
+  },
+  {
+    "name": "Mt. Baker",
+    "region": "PNW",
+    "lat": 48.86,
+    "lon": -121.67,
+    "elev": 1450,
+    "site": "mtbaker.us",
+    "pass": "Other"
+  },
+  {
+    "name": "White Pass",
+    "region": "PNW",
+    "lat": 46.64,
+    "lon": -121.39,
+    "elev": 1750,
+    "site": "skiwhitepass.com",
+    "pass": "Other"
+  },
+  {
+    "name": "Mission Ridge",
+    "region": "PNW",
+    "lat": 47.29,
+    "lon": -120.4,
+    "elev": 1750,
+    "site": "missionridge.com",
+    "pass": "Other"
+  },
+  {
+    "name": "49 Degrees North",
+    "region": "PNW",
+    "lat": 48.3,
+    "lon": -117.56,
+    "elev": 1500,
+    "site": "ski49n.com",
+    "pass": "Other"
+  },
+  {
+    "name": "Mt. Spokane",
+    "region": "PNW",
+    "lat": 47.92,
+    "lon": -117.1,
+    "elev": 1500,
+    "site": "mtspokane.com",
+    "pass": "Other"
+  },
+  {
+    "name": "Bluewood",
+    "region": "PNW",
+    "lat": 46.08,
+    "lon": -117.85,
+    "elev": 1650,
+    "site": "bluewood.com",
+    "pass": "Other"
+  },
+  {
+    "name": "Loup Loup Ski Bowl",
+    "region": "PNW",
+    "lat": 48.4,
+    "lon": -119.91,
+    "elev": 1450,
+    "site": "skitheloup.com",
+    "pass": "Other"
+  },
+  {
+    "name": "Sun Valley",
+    "region": "Northern Rockies",
+    "lat": 43.67,
+    "lon": -114.41,
+    "elev": 2400,
+    "site": "sunvalley.com",
+    "pass": "Ikon"
+  },
+  {
+    "name": "Tamarack Resort (Ikon bonus)",
+    "region": "Northern Rockies",
+    "lat": 44.67,
+    "lon": -116.13,
+    "elev": 1950,
+    "site": "tamarackidaho.com",
+    "pass": "Ikon"
+  }
+]

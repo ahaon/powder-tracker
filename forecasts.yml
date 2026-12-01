@@ -1,0 +1,44 @@
+name: Update and publish forecasts
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
+  push:
+    branches: [main]
+    paths: [index.html, resorts.json, scripts/update_forecasts.py, .github/workflows/forecasts.yml]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: powder-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Retrieve forecasts
+        run: python3 scripts/update_forecasts.py
+      - name: Save cache
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add forecasts.json
+          git diff --cached --quiet || git commit -m 'Update forecast cache'
+          git push origin main
+      - name: Stage website
+        run: |
+          mkdir -p site
+          cp index.html forecasts.json site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deployment
