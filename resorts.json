@@ -6,7 +6,10 @@
     "lat": 46.94,
     "lon": -121.48,
     "elev": 1700,
-    "site": "crystalmountainresort.com"
+    "site": "crystalmountainresort.com",
+    "base_ft": 4400,
+    "summit_ft": 7012,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Stevens Pass",
@@ -15,7 +18,10 @@
     "lat": 47.74,
     "lon": -121.09,
     "elev": 1450,
-    "site": "stevenspass.com"
+    "site": "stevenspass.com",
+    "base_ft": 4061,
+    "summit_ft": 5845,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Alpental",
@@ -24,7 +30,10 @@
     "lat": 47.44,
     "lon": -121.43,
     "elev": 1300,
-    "site": "summitatsnoqualmie.com"
+    "site": "summitatsnoqualmie.com",
+    "base_ft": 3140,
+    "summit_ft": 5420,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Mt. Bachelor",
@@ -33,7 +42,10 @@
     "lat": 43.98,
     "lon": -121.69,
     "elev": 2200,
-    "site": "mtbachelor.com"
+    "site": "mtbachelor.com",
+    "base_ft": 6300,
+    "summit_ft": 9065,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Whistler Blackcomb",
@@ -42,7 +54,10 @@
     "lat": 50.08,
     "lon": -122.95,
     "elev": 1850,
-    "site": "whistlerblackcomb.com"
+    "site": "whistlerblackcomb.com",
+    "base_ft": 2214,
+    "summit_ft": 7494,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Revelstoke",
@@ -51,7 +66,10 @@
     "lat": 51.0,
     "lon": -118.15,
     "elev": 1750,
-    "site": "revelstokemountainresort.com"
+    "site": "revelstokemountainresort.com",
+    "base_ft": 1680,
+    "summit_ft": 7300,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Sun Peaks",
@@ -60,7 +78,10 @@
     "lat": 50.89,
     "lon": -119.88,
     "elev": 1700,
-    "site": "sunpeaksresort.com"
+    "site": "sunpeaksresort.com",
+    "base_ft": 4117,
+    "summit_ft": 6824,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "RED Mountain",
@@ -69,7 +90,10 @@
     "lat": 49.1,
     "lon": -117.85,
     "elev": 1500,
-    "site": "redresort.com"
+    "site": "redresort.com",
+    "base_ft": 3887,
+    "summit_ft": 6807,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Fernie",
@@ -78,7 +102,10 @@
     "lat": 49.46,
     "lon": -115.09,
     "elev": 1500,
-    "site": "skifernie.com"
+    "site": "skifernie.com",
+    "base_ft": 3450,
+    "summit_ft": 7000,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Kicking Horse",
@@ -87,7 +114,10 @@
     "lat": 51.3,
     "lon": -117.05,
     "elev": 1900,
-    "site": "kickinghorseresort.com"
+    "site": "kickinghorseresort.com",
+    "base_ft": 3900,
+    "summit_ft": 8033,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Lake Louise",
@@ -96,7 +126,10 @@
     "lat": 51.44,
     "lon": -116.16,
     "elev": 2100,
-    "site": "skilouise.com"
+    "site": "skilouise.com",
+    "base_ft": 5400,
+    "summit_ft": 8650,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Sunshine Village",
@@ -105,7 +138,10 @@
     "lat": 51.08,
     "lon": -115.77,
     "elev": 2300,
-    "site": "skibanff.com"
+    "site": "skibanff.com",
+    "base_ft": 5440,
+    "summit_ft": 8954,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Palisades Tahoe",
@@ -114,7 +150,10 @@
     "lat": 39.19,
     "lon": -120.26,
     "elev": 2350,
-    "site": "palisadestahoe.com"
+    "site": "palisadestahoe.com",
+    "base_ft": 6200,
+    "summit_ft": 9050,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Kirkwood",
@@ -123,7 +162,10 @@
     "lat": 38.68,
     "lon": -120.07,
     "elev": 2600,
-    "site": "kirkwood.com"
+    "site": "kirkwood.com",
+    "base_ft": 7800,
+    "summit_ft": 9800,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Heavenly",
@@ -132,7 +174,10 @@
     "lat": 38.94,
     "lon": -119.94,
     "elev": 2550,
-    "site": "skiheavenly.com"
+    "site": "skiheavenly.com",
+    "base_ft": 6540,
+    "summit_ft": 10067,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Northstar",
@@ -141,7 +186,10 @@
     "lat": 39.27,
     "lon": -120.13,
     "elev": 2300,
-    "site": "northstarcalifornia.com"
+    "site": "northstarcalifornia.com",
+    "base_ft": 6330,
+    "summit_ft": 8610,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Mammoth",
@@ -150,7 +198,10 @@
     "lat": 37.63,
     "lon": -119.03,
     "elev": 2900,
-    "site": "mammothmountain.com"
+    "site": "mammothmountain.com",
+    "base_ft": 7953,
+    "summit_ft": 11053,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "June Mountain",
@@ -159,7 +210,10 @@
     "lat": 37.77,
     "lon": -119.09,
     "elev": 2700,
-    "site": "junemountain.com"
+    "site": "junemountain.com",
+    "base_ft": 7545,
+    "summit_ft": 10090,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Alta",
@@ -168,7 +222,10 @@
     "lat": 40.58,
     "lon": -111.63,
     "elev": 2900,
-    "site": "alta.com"
+    "site": "alta.com",
+    "base_ft": 8530,
+    "summit_ft": 10550,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Snowbird",
@@ -177,7 +234,10 @@
     "lat": 40.57,
     "lon": -111.65,
     "elev": 2850,
-    "site": "snowbird.com"
+    "site": "snowbird.com",
+    "base_ft": 7760,
+    "summit_ft": 11000,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Brighton",
@@ -186,7 +246,10 @@
     "lat": 40.6,
     "lon": -111.58,
     "elev": 2900,
-    "site": "brightonresort.com"
+    "site": "brightonresort.com",
+    "base_ft": 8755,
+    "summit_ft": 10500,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Solitude",
@@ -195,7 +258,10 @@
     "lat": 40.62,
     "lon": -111.59,
     "elev": 2800,
-    "site": "solitudemountain.com"
+    "site": "solitudemountain.com",
+    "base_ft": 7988,
+    "summit_ft": 10488,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Snowbasin",
@@ -204,7 +270,10 @@
     "lat": 41.21,
     "lon": -111.86,
     "elev": 2300,
-    "site": "snowbasin.com"
+    "site": "snowbasin.com",
+    "base_ft": 6450,
+    "summit_ft": 9350,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Deer Valley",
@@ -213,7 +282,10 @@
     "lat": 40.62,
     "lon": -111.48,
     "elev": 2500,
-    "site": "deervalley.com"
+    "site": "deervalley.com",
+    "base_ft": 6570,
+    "summit_ft": 9570,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Park City",
@@ -222,7 +294,10 @@
     "lat": 40.65,
     "lon": -111.51,
     "elev": 2600,
-    "site": "parkcitymountain.com"
+    "site": "parkcitymountain.com",
+    "base_ft": 6800,
+    "summit_ft": 10026,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Schweitzer",
@@ -231,7 +306,10 @@
     "lat": 48.37,
     "lon": -116.62,
     "elev": 1650,
-    "site": "schweitzer.com"
+    "site": "schweitzer.com",
+    "base_ft": 3960,
+    "summit_ft": 6400,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Big Sky",
@@ -240,7 +318,10 @@
     "lat": 45.28,
     "lon": -111.4,
     "elev": 2600,
-    "site": "bigskyresort.com"
+    "site": "bigskyresort.com",
+    "base_ft": 7500,
+    "summit_ft": 11166,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Jackson Hole",
@@ -249,7 +330,10 @@
     "lat": 43.59,
     "lon": -110.86,
     "elev": 2600,
-    "site": "jacksonhole.com"
+    "site": "jacksonhole.com",
+    "base_ft": 6311,
+    "summit_ft": 10450,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Steamboat",
@@ -258,7 +342,10 @@
     "lat": 40.46,
     "lon": -106.77,
     "elev": 2700,
-    "site": "steamboat.com"
+    "site": "steamboat.com",
+    "base_ft": 6900,
+    "summit_ft": 10568,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Winter Park",
@@ -267,7 +354,10 @@
     "lat": 39.88,
     "lon": -105.76,
     "elev": 3200,
-    "site": "winterparkresort.com"
+    "site": "winterparkresort.com",
+    "base_ft": 9000,
+    "summit_ft": 12060,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Copper",
@@ -276,7 +366,10 @@
     "lat": 39.48,
     "lon": -106.16,
     "elev": 3300,
-    "site": "coppercolorado.com"
+    "site": "coppercolorado.com",
+    "base_ft": 9712,
+    "summit_ft": 12313,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Arapahoe Basin",
@@ -285,7 +378,10 @@
     "lat": 39.64,
     "lon": -105.87,
     "elev": 3500,
-    "site": "arapahoebasin.com"
+    "site": "arapahoebasin.com",
+    "base_ft": 10780,
+    "summit_ft": 13050,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Vail",
@@ -294,7 +390,10 @@
     "lat": 39.61,
     "lon": -106.35,
     "elev": 3100,
-    "site": "vail.com"
+    "site": "vail.com",
+    "base_ft": 8120,
+    "summit_ft": 11570,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Beaver Creek",
@@ -303,7 +402,10 @@
     "lat": 39.6,
     "lon": -106.52,
     "elev": 3000,
-    "site": "beavercreek.com"
+    "site": "beavercreek.com",
+    "base_ft": 8100,
+    "summit_ft": 11440,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Breckenridge",
@@ -312,7 +414,10 @@
     "lat": 39.48,
     "lon": -106.07,
     "elev": 3300,
-    "site": "breckenridge.com"
+    "site": "breckenridge.com",
+    "base_ft": 9600,
+    "summit_ft": 12998,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Keystone",
@@ -321,7 +426,10 @@
     "lat": 39.59,
     "lon": -105.95,
     "elev": 3200,
-    "site": "keystoneresort.com"
+    "site": "keystoneresort.com",
+    "base_ft": 9280,
+    "summit_ft": 12408,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Crested Butte",
@@ -330,7 +438,10 @@
     "lat": 38.9,
     "lon": -106.96,
     "elev": 3200,
-    "site": "skicb.com"
+    "site": "skicb.com",
+    "base_ft": 9375,
+    "summit_ft": 12162,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Aspen Snowmass",
@@ -339,7 +450,10 @@
     "lat": 39.19,
     "lon": -106.95,
     "elev": 3200,
-    "site": "aspensnowmass.com"
+    "site": "aspensnowmass.com",
+    "base_ft": 8104,
+    "summit_ft": 12510,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Telluride",
@@ -348,7 +462,10 @@
     "lat": 37.93,
     "lon": -107.85,
     "elev": 3200,
-    "site": "tellurideskiresort.com"
+    "site": "tellurideskiresort.com",
+    "base_ft": 8725,
+    "summit_ft": 13150,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Summit Central",
@@ -357,7 +474,10 @@
     "lon": -121.41,
     "elev": 1150,
     "site": "summitatsnoqualmie.com",
-    "pass": "Ikon"
+    "pass": "Ikon",
+    "base_ft": 2840,
+    "summit_ft": 3865,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Summit East",
@@ -366,7 +486,10 @@
     "lon": -121.4,
     "elev": 1150,
     "site": "summitatsnoqualmie.com",
-    "pass": "Ikon"
+    "pass": "Ikon",
+    "base_ft": 2610,
+    "summit_ft": 3800,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Mt. Baker",
@@ -375,7 +498,10 @@
     "lon": -121.67,
     "elev": 1450,
     "site": "mtbaker.us",
-    "pass": "Other"
+    "pass": "Other",
+    "base_ft": 3500,
+    "summit_ft": 5089,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "White Pass",
@@ -384,7 +510,10 @@
     "lon": -121.39,
     "elev": 1750,
     "site": "skiwhitepass.com",
-    "pass": "Other"
+    "pass": "Other",
+    "base_ft": 4500,
+    "summit_ft": 6550,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Mission Ridge",
@@ -393,7 +522,10 @@
     "lon": -120.4,
     "elev": 1750,
     "site": "missionridge.com",
-    "pass": "Other"
+    "pass": "Other",
+    "base_ft": 4570,
+    "summit_ft": 6820,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "49 Degrees North",
@@ -402,7 +534,10 @@
     "lon": -117.56,
     "elev": 1500,
     "site": "ski49n.com",
-    "pass": "Other"
+    "pass": "Other",
+    "base_ft": 3923,
+    "summit_ft": 5774,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Mt. Spokane",
@@ -411,7 +546,10 @@
     "lon": -117.1,
     "elev": 1500,
     "site": "mtspokane.com",
-    "pass": "Other"
+    "pass": "Other",
+    "base_ft": 4200,
+    "summit_ft": 5889,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Bluewood",
@@ -420,7 +558,10 @@
     "lon": -117.85,
     "elev": 1650,
     "site": "bluewood.com",
-    "pass": "Other"
+    "pass": "Other",
+    "base_ft": 4545,
+    "summit_ft": 5670,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Loup Loup Ski Bowl",
@@ -429,7 +570,10 @@
     "lon": -119.91,
     "elev": 1450,
     "site": "skitheloup.com",
-    "pass": "Other"
+    "pass": "Other",
+    "base_ft": 4020,
+    "summit_ft": 5280,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Sun Valley",
@@ -438,7 +582,10 @@
     "lon": -114.41,
     "elev": 2400,
     "site": "sunvalley.com",
-    "pass": "Ikon"
+    "pass": "Ikon",
+    "base_ft": 5750,
+    "summit_ft": 9150,
+    "elevation_status": "approximate_unverified"
   },
   {
     "name": "Tamarack Resort (Ikon bonus)",
@@ -447,6 +594,9 @@
     "lon": -116.13,
     "elev": 1950,
     "site": "tamarackidaho.com",
-    "pass": "Ikon"
+    "pass": "Ikon",
+    "base_ft": 4900,
+    "summit_ft": 7700,
+    "elevation_status": "approximate_unverified"
   }
 ]
