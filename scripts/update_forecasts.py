@@ -34,7 +34,7 @@ def fetch(rs):
             if attempt: raise
             time.sleep(5)
 def main():
-    rs=json.loads((ROOT/'resorts.json').read_text()); path=ROOT/'forecasts.json'; old=json.loads(path.read_text()) if path.exists() else {}; entries=old.get('resorts',{}); errors=[]; count=0
+    rs=json.loads((ROOT/'resorts.json').read_text()); path=ROOT/'forecasts.json'; old=json.loads(path.read_text()) if path.exists() else {}; entries={k:v for k,v in old.get('resorts',{}).items() if k in {r['name'] for r in rs}}; errors=[]; count=0
     for i in range(0,len(rs),5):
         batch=rs[i:i+5]
         try: results=fetch(batch)
