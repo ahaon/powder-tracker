@@ -468,30 +468,6 @@
     "elevation_status": "approximate_unverified"
   },
   {
-    "name": "Summit Central",
-    "region": "PNW",
-    "lat": 47.42,
-    "lon": -121.41,
-    "elev": 1150,
-    "site": "summitatsnoqualmie.com",
-    "pass": "Ikon",
-    "base_ft": 2840,
-    "summit_ft": 3865,
-    "elevation_status": "approximate_unverified"
-  },
-  {
-    "name": "Summit East",
-    "region": "PNW",
-    "lat": 47.4,
-    "lon": -121.4,
-    "elev": 1150,
-    "site": "summitatsnoqualmie.com",
-    "pass": "Ikon",
-    "base_ft": 2610,
-    "summit_ft": 3800,
-    "elevation_status": "approximate_unverified"
-  },
-  {
     "name": "Mt. Baker",
     "region": "PNW",
     "lat": 48.86,
@@ -540,40 +516,16 @@
     "elevation_status": "approximate_unverified"
   },
   {
-    "name": "Mt. Spokane",
+    "name": "Mt. Hood Meadows",
     "region": "PNW",
-    "lat": 47.92,
-    "lon": -117.1,
-    "elev": 1500,
-    "site": "mtspokane.com",
-    "pass": "Other",
-    "base_ft": 4200,
-    "summit_ft": 5889,
-    "elevation_status": "approximate_unverified"
-  },
-  {
-    "name": "Bluewood",
-    "region": "PNW",
-    "lat": 46.08,
-    "lon": -117.85,
-    "elev": 1650,
-    "site": "bluewood.com",
-    "pass": "Other",
-    "base_ft": 4545,
-    "summit_ft": 5670,
-    "elevation_status": "approximate_unverified"
-  },
-  {
-    "name": "Loup Loup Ski Bowl",
-    "region": "PNW",
-    "lat": 48.4,
-    "lon": -119.91,
-    "elev": 1450,
-    "site": "skitheloup.com",
-    "pass": "Other",
-    "base_ft": 4020,
-    "summit_ft": 5280,
-    "elevation_status": "approximate_unverified"
+    "lat": 45.33,
+    "lon": -121.67,
+    "elev": 1900,
+    "site": "skihood.com",
+    "base_ft": 4523,
+    "summit_ft": 7300,
+    "elevation_status": "approximate_unverified",
+    "pass": "Other"
   },
   {
     "name": "Sun Valley",
