@@ -1,0 +1,61 @@
+name: Preview and browser smoke test
+on:
+  push:
+    branches: [v0.8-ux]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Prepare preview
+        run: |
+          mkdir preview
+          cp index.html forecasts.json preview/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: powder-tracker-preview
+          path: preview/
+      - name: Install browser test tools
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Smoke test
+        run: |
+          python3 -m http.server 8765 --directory preview &
+          node <<'JS'
+          const {chromium}=require('playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch();
+            try {
+              const page=await browser.newPage({viewport:{width:1440,height:900}});
+              const errors=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              await page.goto('http://localhost:8765');
+              await page.waitForFunction(()=>!document.querySelector('#refresh').disabled);
+              assert.match(await page.locator('#status').innerText(),/Shared forecasts:/);
+              assert.equal(await page.locator('#heat tbody tr').count(),46);
+              await page.selectOption('#heatLimit','10');
+              assert.equal(await page.locator('#heat tbody tr').count(),10);
+              await page.locator('#heat tbody button').first().click();
+              assert.match(await page.locator('#detail h2').first().innerText(),/10-day forecast/);
+              await page.selectOption('#horizon','3');
+              assert.equal(await page.locator('#windowCards article').count(),2);
+              await page.screenshot({path:'desktop.png',fullPage:true});
+              await page.setViewportSize({width:390,height:844});
+              await page.screenshot({path:'mobile.png',fullPage:true});
+              assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Mobile horizontal overflow');
+              assert.deepEqual(errors,[]);
+            } finally {await browser.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: preview-screenshots
+          path: |
+            desktop.png
+            mobile.png
