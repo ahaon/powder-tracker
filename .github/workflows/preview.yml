@@ -1,7 +1,8 @@
 name: Preview and browser smoke test
 on:
   push:
-    branches: [v0.8-ux]
+    branches: [v0.9-snow-intelligence]
+    paths: ['index.html', '.github/workflows/preview.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -38,10 +39,13 @@ jobs:
               await page.waitForFunction(()=>!document.querySelector('#refresh').disabled);
               assert.match(await page.locator('#status').innerText(),/Shared forecasts:/);
               assert.equal(await page.locator('#heat tbody tr').count(),46);
+              assert.equal(await page.locator('#heat7 tbody tr').count(),46);
+              assert.match(await page.locator('#heatSection').innerText(),/freezing/i);
               await page.selectOption('#heatLimit','10');
               assert.equal(await page.locator('#heat tbody tr').count(),10);
               await page.locator('#heat tbody button').first().click();
               assert.match(await page.locator('#detail h2').first().innerText(),/10-day forecast/);
+              assert.equal(await page.locator('#detail th').filter({hasText:'Storm risk'}).count(),1);
               await page.selectOption('#horizon','3');
               assert.equal(await page.locator('#windowCards article').count(),2);
               await page.screenshot({path:'desktop.png',fullPage:true});
