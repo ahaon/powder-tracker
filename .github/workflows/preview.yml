@@ -41,7 +41,7 @@ jobs:
               await page.selectOption('#heatLimit','10');
               assert.equal(await page.locator('#heat tbody tr').count(),10);
               await page.locator('#heat tbody button').first().click();
-              assert.match(await page.locator('#detail h2').innerText(),/10-day forecast/);
+              assert.match(await page.locator('#detail h2').first().innerText(),/10-day forecast/);
               await page.selectOption('#horizon','3');
               assert.equal(await page.locator('#windowCards article').count(),2);
               await page.screenshot({path:'desktop.png',fullPage:true});
