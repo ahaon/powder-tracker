@@ -2,7 +2,7 @@ name: Update and publish forecasts
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 */3 * * *'
+    - cron: '17 */6 * * *'
   push:
     branches: [main]
     paths: [index.html, resorts.json, scripts/update_forecasts.py, .github/workflows/forecasts.yml]
@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: main
       - name: Retrieve forecasts
